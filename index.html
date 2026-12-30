@@ -95,6 +95,12 @@ button,.bt{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-w
 .vt .vz{height:64px;display:grid;align-items:center;font-size:16px;line-height:1.25}
 .vt .gd{min-height:44px;padding:6px 10px;border-radius:99px;box-shadow:inset 0 0 0 1.5px #22304F}
 #ig{margin:12px 0}
+.carta{cursor:zoom-in;border:0;padding:0;background:none}.carta i,#dt{position:absolute;inset:0;background-size:100% 100%;-webkit-mask-size:100% 100%;mask-size:100% 100%;pointer-events:none}.carta img.r{box-shadow:none;filter:drop-shadow(0 .3cqw .6cqw rgba(20,25,45,.3))}
+.op.mi2 button{border-radius:50%;aspect-ratio:1;width:44px;height:44px}.op.mi2{display:flex;gap:14px;margin:12px 0 0;padding:6px}
+.nota{margin-top:10px;font-size:16px}.lk{min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px}
+.mz{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.mz input{width:22px;height:22px;accent-color:#22304F}
+.dz{position:relative;display:block}.dz img{display:block}
+[hidden]{display:none!important}.cs img[src*='-k-arco'],.cs img[src*='-k-ondas'],.cs img[src*='manual-redondo'],.cs img[src*='manual-vegetal'],.cs img[src*='lacre-cera']{box-shadow:none;filter:drop-shadow(0 6px 12px rgba(20,25,45,.22))}
 /* faixas */
 .fx{padding:clamp(48px,8vw,96px) 0}.fx .sub{max-width:62ch;margin-top:12px}
 .gz{container-type:inline-size}.es{display:grid;grid-auto-rows:calc((100cqw - 42px)/4);grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
@@ -133,25 +139,28 @@ footer{background:#22304F;color:#FAF6F0;padding:64px 0;text-align:center}footer 
 <div class="mt">
 <div class="pal2"><div class="cena" id="cena">
 <div class="cx pat"><div><img src="i/logo-gold.svg" alt="Tampa da caixa dos padrinhos"></div></div>
-<div class="env"><div class="dent pat"></div><div class="aba"><i class="pat"></i></div><div class="carta"><img id="ic" alt="Convite escolhido"></div><div class="bolso"></div><div class="fech"></div><img class="lac" id="il" alt=""></div>
+<div class="env"><div class="dent pat"></div><div class="aba"><i class="pat"></i></div><button class="carta" id="ca" aria-label="Ver o convite e o papel de perto"><img id="ic" alt="Convite escolhido"><i id="ct"></i></button><div class="bolso"></div><div class="fech"></div><img class="lac" id="il" alt=""></div>
 <img class="ml" id="im" alt="Manual dos padrinhos escolhido">
 <div class="choc pat"><div><img src="i/logo-gold.svg" alt="Embalagem do chocolate"></div></div>
 <div class="tg pat"></div>
 </div></div>
 <div class="gr">
-<div><h3>Convite <span id="nc"></span></h3><!--FOTO--><div class="tb" id="tb" role="group" aria-label="Estilo do convite"></div><!--/FOTO--><div class="op cv" id="oc" role="group" aria-label="Convite"></div></div>
-<div><h3>Dentro do envelope <span id="nf"></span></h3><div class="op" id="of" role="group" aria-label="Forro do envelope"></div></div>
+<div><h3>Convite <span id="nc"></span></h3><div class="tb" id="tb" role="group" aria-label="Estilo do convite"></div><div class="op mi2" id="kc" role="group" aria-label="Cor do convite" hidden></div><div class="op cv" id="oc" role="group" aria-label="Convite"></div></div>
+<div><h3>Papel do convite <span id="np"></span></h3><div class="op" id="op" role="group" aria-label="Papel do convite"></div><p class="nota" id="pd"></p><button class="lk" id="vp">Ver o papel de perto</button></div>
+<div><h3>Dentro do envelope <span id="nf"></span></h3><div class="tb" id="tf" role="group" aria-label="Tipo de estampa"></div><div class="op" id="of" role="group" aria-label="Forro do envelope"></div></div>
 <div><h3>Cor do envelope <span id="ne"></span></h3><div class="op co" id="oe" role="group" aria-label="Cor do envelope"></div></div>
 <div><h3>Lacre <span id="nl"></span></h3><div class="op co" id="ol" role="group" aria-label="Lacre"></div></div>
-<div><h3>Manual <span id="nm"></span></h3><div class="op" id="om" role="group" aria-label="Manual dos padrinhos"></div></div>
-<div><h3>Caixa dos padrinhos <span id="nx"></span></h3><div class="op" id="ox" role="group" aria-label="Caixa dos padrinhos"></div></div>
+<div><h3>Manual <span id="nm"></span></h3><div class="tb" id="tm" role="group" aria-label="Tipo de estampa"></div><div class="op" id="om" role="group" aria-label="Manual dos padrinhos"></div></div>
+<div><h3>Caixa dos padrinhos <span id="nx"></span></h3><div class="tb" id="tx" role="group" aria-label="Tipo de estampa"></div><div class="op" id="ox" role="group" aria-label="Caixa dos padrinhos"></div></div>
 <div><h3>Vai junto com esse convite</h3><div class="jt" id="jt"></div></div>
-<div class="fim"><button class="bt" id="cop">Copiar link desta combinação</button><button class="bt v" id="sor">Sortear</button></div>
+<div><h3>Ver tudo em PDF</h3><p class="nota">Junta num arquivo só o que está escolhido agora: convite, envelope, manual, caixa, save the date e WhatsApp.</p><label class="mz"><input type="checkbox" id="pm" checked>Incluir as mesas dos estádios</label><div class="fim" style="margin-top:8px"><button class="bt" id="pdf">Montar o PDF</button><a class="bt" id="pa" download="Lucas-e-Karen-identidade.pdf" hidden>Baixar o PDF</a><button class="bt v" id="ps" hidden>Compartilhar</button></div><p class="nota" id="pe" role="status"></p></div>
+<div class="fim"><button class="bt v" id="cop">Copiar link desta combinação</button><button class="bt v" id="sor">Sortear</button></div>
 <input id="url" readonly hidden aria-label="Link para copiar">
 <div id="votos"><h3>A favorita de cada um</h3><div class="vt" id="vt"></div><p id="ig" aria-live="polite"></p><button class="bt v" id="mv">Copiar link com as favoritas</button></div>
 </div></div>
 </div></section>
-<!--FOTO--><section class="fx" style="background:#F29AD8"><div class="c ent"><h2>Com as fotos de vocês</h2><p class="sub">As mesmas três ideias em cores, em preto e branco e mescladas, com um pouco de cor no meio. Toque em uma para ver de perto.</p><div class="tr" id="tr"></div></div></section><!--/FOTO-->
+<section class="fx" id="karen"><div class="c ent"><h2>As ideias da pasta da Karen</h2><p class="sub">Lírios em traço fino, peônias, o Haras em gravura, letra caligráfica, lacre de cera e os manuais de argola. Escolha uma cor e toque para ampliar.</p><div class="op mi2" id="k2" role="group" aria-label="Cor das ideias"></div><div class="cs sb" id="ck"></div></div></section>
+<!--FOTO--><section class="fx" style="background:#F29AD8"><div class="c ent"><h2>Com as fotos de vocês</h2><p class="sub">As mesmas ideias em cores, em preto e branco e mescladas, com o Haras em cor e sem cor nas últimas. Toque em uma para ver de perto.</p><div class="tr" id="tr"></div></div></section><!--/FOTO-->
 <section class="fx"><div class="c ent"><h2>As estampas</h2><p class="sub">A primeira conta a história de vocês: os óculos escuros, a bola, a rosa da mesa e o lírio do buquê. Toque para ampliar.</p><div class="gz"><div class="es" id="es"></div></div></div></section>
 <section class="fx" style="background:#FCEAF4"><div class="c ent"><h2>Os convites desenhados</h2><div class="cs sb" id="cc"></div></div></section>
 <section class="fx"><div class="c ent"><h2>O manual com o lírio</h2><p class="sub">O mesmo modelo que a Karen gostou. Só a estampa mudou.</p><div class="cs" id="m1"></div></div>
@@ -160,60 +169,77 @@ footer{background:#22304F;color:#FAF6F0;padding:64px 0;text-align:center}footer 
 <div class="c ent" style="margin-top:clamp(44px,6vw,72px)"><h2>O que vai na mesa</h2><button class="mp" id="mp" data-s="i/mesa-posta.webp" data-a="Simulação da mesa posta"><img src="i/mesa-posta.webp" width="1600" height="1100" alt="Simulação da mesa posta, com cardápio, nome do convidado e placa do estádio" loading="lazy"></button><div class="cs sb" id="cm"></div></div></section>
 <section class="fx" style="background:#FCEAF4"><div class="c ent"><h2>Onde mais os desenhos entram</h2><div class="cs sb" id="cx"></div></div></section>
 <footer><div class="c"><img src="i/logo-champ.svg" alt="Monograma LK"><p class="it" style="font-size:28px">18 de setembro de 2027</p><p style="margin-top:22px"><a class="bt" style="background:#F29AD8;color:#22304F" href="#montar">Voltar e escolher</a></p></div></footer>
-<dialog id="dl" aria-label="Imagem ampliada"><div><img id="di" alt=""></div><div class="fb"><a class="bt" id="dp" download hidden>Baixar PDF</a><button class="bt" id="df">Fechar</button></div></dialog>
+<dialog id="dl" aria-label="Imagem ampliada"><div><span class="dz"><img id="di" alt=""><i id="dt"></i></span></div><div class="fb"><a class="bt" id="dp" download hidden>Baixar PDF</a><button class="bt" id="df">Fechar</button></div></dialog>
 <script>
 {
 const $=i=>document.getElementById(i),R=document.documentElement,calma=matchMedia('(prefers-reduced-motion:reduce)').matches;R.classList.add('js');
 const FOTO=true;
-const CV={lirio:'Um lírio só',nos:'Nós dois',pequenos:'Desde pequenos','ontem-hoje':'Ontem e hoje',letra:'Só letra',estampado:'Estampado',noite:'Lírio à noite',aquarela:'Aquarela, a primeira',lugar:'Aquarela com o lugar'};
-const FT={cor:'Em cores',pb:'Preto e branco',mix:'Mesclado'},FI={casal:'Nós dois',pequenos:'Desde pequenos','ontem-hoje':'Ontem e hoje'},DES=Object.keys(CV);
+const CV={lirio:'Um lírio só',nos:'Nós dois',pequenos:'Desde pequenos','ontem-hoje':'Ontem e hoje',letra:'Só letra',estampado:'Estampado',noite:'Lírio à noite',aquarela:'Aquarela, a primeira',lugar:'O lugar, em cor','lugar-pb':'O lugar, sem cor',altar:'Vocês no altar, em cor','altar-pb':'Vocês no altar, sem cor'};
+const FT={cor:'Em cores',pb:'Preto e branco',mix:'Mesclado'},FI={casal:'Nós dois',pequenos:'Desde pequenos','ontem-hoje':'Ontem e hoje',lugar:'Nós dois e o lugar','lugar-pequenos':'Pequenos e o lugar'},DES=Object.keys(CV);
 if(FOTO)for(const m in FT)for(const i in FI)CV['foto-'+i+'-'+m]=FI[i]+', '+FT[m].toLowerCase();
+const KM={moldura:'Moldura de lírios',peonia:'Peônias',arco:'Em arco',ondas:'Borda ondulada',faixa:'Faixa e monograma'},KN={azul:['Azul','#3F5E96'],rosa:['Rosa','#C45398'],ouro:['Dourado','#B09256'],marinho:['Marinho','#22304F']};
+for(const c in KN)for(const m in KM)CV['k-'+m+'-'+c]=KM[m]+', '+KN[c][0].toLowerCase();
+const PP={fosco:['Fosco','Liso e sem brilho. O mais simples, com leitura fácil.'],acetinado:['Acetinado','Liso, com um brilho leve. Deixa as fotos mais vivas.'],perolado:['Perolado','Tem brilho de pérola, que muda conforme a luz.'],linho:['Linho','Relevo de tecido, com trama fina.'],verge:['Vergê','Linhas finas em relevo, com cara de carta antiga.'],algodao:['Algodão','Grosso, macio e texturizado. Bom para letra em relevo.'],vegetal:['Vegetal','Folha translúcida por cima do convite.']};
 const img=k=>'i/'+({aquarela:'Convite-frente',lugar:'Convite-frente-2'}[k]||'convite-'+k)+'.webp';
 const ES={'hist-perola':['História, pérola','#FAF6F0'],'hist-rosa':['História, rosa','#F7CBE6'],'hist-marinho':['História, marinho','#22304F'],'hist-serenity':['História, serenity','#D3DEF0'],'lirio-perola':['Lírio, pérola','#FAF6F0'],'lirio-rosa':['Lírio, rosa','#F29AD8'],'lirio-marinho':['Lírio, marinho e ouro','#22304F'],'lirio-serenity':['Lírio, serenity','#92A8D1'],'mono-perola':['Monograma, pérola','#FAF6F0'],'mono-marinho':['Monograma, marinho','#22304F'],'coisas-perola':['Nossas coisas, pérola','#FAF6F0'],'coisas-rosa':['Nossas coisas, rosa','#F7CBE6']};
 if(FOTO)Object.assign(ES,{'foto-cor':['Fotos, em cores','#FCEAF4'],'foto-pb':['Fotos, preto e branco','#F7CBE6'],'foto-mix':['Fotos, mesclado','#D3DEF0']});
+ES['lirio-ouro']=['Lírio, ouro velho','#FAF6F0'];
+for(const[f,n]of[['peonia','Peônias'],['toile','O Haras'],['listra','Listras e lírios']])for(const c in KN)ES[f+'-'+c]=[n+', '+KN[c][0].toLowerCase(),f==='peonia'?{rosa:'#FCEAF4',marinho:'#D3DEF0'}[c]||'#FAF6F0':'#FAF6F0'];
+const MX={};for(const[f,n]of[['redondo','Redondo na argola'],['vegetal','Papel vegetal']])for(const c in KN)MX[f+'-'+c]=[n+', '+KN[c][0].toLowerCase(),'#FAF6F0'];
+const MM={...ES,...MX},fam=k=>/^(hist|coisas)/.test(k)?'voces':k.split('-')[0],FA={voces:'Vocês',lirio:'Lírio',peonia:'Peônia',toile:'O Haras',listra:'Listras',mono:'Monograma',...(FOTO?{foto:'Fotos'}:{})},FB={...FA,redondo:'Redondo',vegetal:'Vegetal'};
 // nome, convite, forro, manual, fundo, tinta, envelope
-const T=[['A ideia da Karen','lirio','hist-rosa','lirio-rosa','#FCEAF4','#22304F','#FAF6F0'],['Nossa história','nos','hist-perola','hist-rosa','#D3DEF0','#22304F','#92A8D1'],['Desde pequenos','pequenos','coisas-rosa','hist-serenity','#F7CBE6','#22304F','#FAF6F0'],['Lírio à noite','noite','lirio-marinho','lirio-marinho','#22304F','#FAF6F0','#EFE3C6'],['Só o lírio','lirio','lirio-perola','lirio-perola','#EFE9DF','#22304F','#F7CBE6'],['Monograma','letra','mono-marinho','mono-perola','#92A8D1','#22304F','#FAF6F0'],['Bem ousado','ontem-hoje','hist-marinho','hist-marinho','#F29AD8','#22304F','#FAF6F0']];
-if(FOTO)T.splice(1,0,['Foto em cores','foto-casal-cor','foto-cor','foto-cor','#F7CBE6','#22304F','#FAF6F0'],['Foto em preto e branco','foto-casal-pb','foto-pb','foto-pb','#F29AD8','#22304F','#FAF6F0'],['Foto mesclada','foto-ontem-hoje-mix','foto-mix','foto-mix','#92A8D1','#22304F','#F7CBE6']);
-const EN={'#FAF6F0':'Pérola','#EFE3C6':'Champanhe','#F7CBE6':'Rosa bebê','#F29AD8':'Rosa','#D3DEF0':'Azul claro','#92A8D1':'Serenity','#22304F':'Marinho'},EK=Object.keys(EN);
-const LA={nos:'Vocês pequenos',lirio:'Lírio',lk:'Monograma'},las=k=>'i/lacre-'+k+(k==='lk'?'.svg':'.webp');
-const S={c:'',f:'',m:'',x:'',l:'',fundo:'',tinta:'',env:''};
+const T=[['A ideia da Karen','lirio','hist-rosa','lirio-rosa','#FCEAF4','#22304F','#FAF6F0'],['Pasta da Karen, azul','k-moldura-azul','toile-azul','redondo-azul','#D3DEF0','#22304F','#22304F','toile-azul','cera-ouro'],['Pasta da Karen, rosa','k-ondas-rosa','listra-rosa','vegetal-rosa','#FCEAF4','#22304F','#F29AD8','listra-rosa','cera-ouro'],['Peônias','k-peonia-rosa','peonia-rosa','peonia-rosa','#F7CBE6','#22304F','#FAF6F0','peonia-rosa','cera-rosa'],['Arco marinho','k-arco-marinho','toile-ouro','redondo-marinho','#EFE9DF','#22304F','#EFE3C6','toile-ouro','cera-marinho'],['Nossa história','nos','hist-perola','hist-rosa','#D3DEF0','#22304F','#92A8D1'],['Desde pequenos','pequenos','coisas-rosa','hist-serenity','#F7CBE6','#22304F','#FAF6F0'],['Lírio à noite','noite','lirio-marinho','lirio-marinho','#22304F','#FAF6F0','#EFE3C6'],['Só o lírio','lirio','lirio-perola','lirio-perola','#EFE9DF','#22304F','#F7CBE6'],['Monograma','letra','mono-marinho','mono-perola','#92A8D1','#22304F','#FAF6F0'],['Bem ousado','ontem-hoje','hist-marinho','hist-marinho','#F29AD8','#22304F','#FAF6F0']];
+if(FOTO)T.splice(5,0,['Foto em cores','foto-casal-cor','foto-cor','foto-cor','#F7CBE6','#22304F','#FAF6F0'],['Foto em preto e branco','foto-casal-pb','foto-pb','foto-pb','#F29AD8','#22304F','#FAF6F0'],['Foto mesclada','foto-ontem-hoje-mix','foto-mix','foto-mix','#92A8D1','#22304F','#F7CBE6'],['Com o lugar','foto-lugar-cor','lirio-rosa','lirio-rosa','#FCEAF4','#22304F','#EFE3C6'],['No altar','altar','hist-perola','lirio-serenity','#D3DEF0','#22304F','#F7CBE6']);
+const EN={'#FAF6F0':'Pérola','#EFE3C6':'Champanhe','#F7CBE6':'Rosa bebê','#F29AD8':'Rosa','#D3DEF0':'Azul claro','#92A8D1':'Serenity','#22304F':'Marinho','#6F91C4':'Azul acinzentado','#3F5E96':'Azul'},EK=Object.keys(EN);
+const LA={nos:'Vocês pequenos',lirio:'Lírio',lk:'Monograma','cera-ouro':'Cera dourada','cera-rosa':'Cera rosa','cera-azul':'Cera azul','cera-marinho':'Cera marinho'},las=k=>'i/lacre-'+k+(k==='lk'?'.svg':'.webp');
+const S={c:'',f:'',m:'',x:'',l:'',p:'fosco',fundo:'',tinta:'',env:''};
 let fe=0,fl=0; // envelope e lacre escolhidos à mão não mudam sozinhos
-const lacre=()=>/hist|coisas/.test(S.f)&&!/foto/.test(S.c)?'nos':'lirio';
-const cod=()=>`c-${S.c}--f-${S.f}--m-${S.m}--x-${S.x}--e-${EK.indexOf(S.env)}--l-${S.l}`;
-const le=t=>{const h=/^c-([a-z-]+?)--f-([a-z-]+?)--m-([a-z-]+?)(?:--x-([a-z-]+?)--e-(\d)--l-([a-z]+))?$/.exec(t);return h&&CV[h[1]]&&ES[h[2]]&&ES[h[3]]&&(!h[4]||ES[h[4]]&&EK[h[5]]&&LA[h[6]])?{c:h[1],f:h[2],m:h[3],x:h[4]||h[3],env:EK[h[5]],l:h[6]}:null};
-const parc=c=>{const q=/^foto-(.+)-(cor|pb|mix)$/.exec(c);if(q)return[['save-foto-'+q[2],'Save the date'],['digital-foto-'+q[2],'WhatsApp']];const p=/pequenos|ontem/.test(c),n=/nos|estampado/.test(c);return[['save-'+(p||n?'pequenos':'lirio'),'Save the date'],['digital-'+(p?'pequenos':n?'nos':'lirio'),'WhatsApp']]};
+const lacre=()=>/^k-/.test(S.c)?'cera-ouro':/hist|coisas/.test(S.f)&&!/foto/.test(S.c)?'nos':'lirio';
+const cod=()=>`c-${S.c}--f-${S.f}--m-${S.m}--x-${S.x}--e-${EK.indexOf(S.env)}--l-${S.l}--p-${S.p}`;
+const le=t=>{const h=/^c-([a-z-]+?)--f-([a-z-]+?)--m-([a-z-]+?)(?:--x-([a-z-]+?)--e-(\d)--l-([a-z-]+?)(?:--p-([a-z]+))?)?$/.exec(t);return h&&CV[h[1]]&&ES[h[2]]&&MM[h[3]]&&(!h[4]||ES[h[4]]&&EK[h[5]]&&LA[h[6]])?{c:h[1],f:h[2],m:h[3],x:h[4]||(ES[h[3]]?h[3]:h[2]),env:EK[h[5]],l:h[6],p:PP[h[7]]?h[7]:'fosco'}:null};
+const grp=k=>/^k-/.test(k)?'kar':/^foto-/.test(k)?k.split('-').pop():'des';let KC='azul';
+const tex=(e,k,p)=>{e.style.backgroundImage=p==='fosco'?'none':`url(i/papel-${p}.webp)`;const m=/^k-(arco|ondas)/.test(k)?`url(${img(k)})`:'none';e.style.webkitMaskImage=m;e.style.maskImage=m};
+const parc=c=>{const q=/^foto-(.+)-(cor|pb|mix)$/.exec(c);if(q)return[['save-foto-'+q[2],'Save the date'],['digital-foto-'+q[2],'WhatsApp']];const p=/pequenos|ontem/.test(c),n=/nos|estampado|altar/.test(c);return[['save-'+(p||n?'pequenos':'lirio'),'Save the date'],['digital-'+(p?'pequenos':n?'nos':'lirio'),'WhatsApp']]};
 const url=e=>`url(i/est-${e}.webp)`;
 const luz=h=>{const n=parseInt(h.slice(1),16);return(n>>16)*.3+(n>>8&255)*.59+(n&255)*.11};
 let pr=0;
+function velho(){if(!$('pa').hidden){URL.revokeObjectURL($('pa').href);$('pa').hidden=$('ps').hidden=true;$('pdf').hidden=false;$('pe').textContent=''}}
 function pinta(rep){
   const s=R.style;s.setProperty('--fundo',S.fundo);s.setProperty('--tinta',S.tinta);s.setProperty('--env',S.env);
   s.setProperty('--forro',url(S.f));s.setProperty('--forroc',ES[S.f][1]);s.setProperty('--cai',url(S.x));s.setProperty('--caic',ES[S.x][1]);
   $('ic').src=img(S.c);$('im').src=`i/manual-${S.m}-1-capa.webp`;$('il').src=las(S.l);
-  $('nc').textContent=CV[S.c];$('nf').textContent=ES[S.f][0];$('nm').textContent=ES[S.m][0];$('nx').textContent=ES[S.x][0];$('ne').textContent=EN[S.env];$('nl').textContent=LA[S.l];
+  $('nc').textContent=CV[S.c];$('nf').textContent=ES[S.f][0];$('nm').textContent=MM[S.m][0];$('np').textContent=PP[S.p][0];$('pd').textContent=PP[S.p][1]+' A tela só dá uma ideia, peçam uma amostra na gráfica.';$('ic').className=/^k-(arco|ondas)/.test(S.c)?'r':'';tex($('ct'),S.c,S.p);velho();$('nx').textContent=ES[S.x][0];$('ne').textContent=EN[S.env];$('nl').textContent=LA[S.l];
   $('jt').innerHTML=parc(S.c).map(([k,n])=>`<button data-s="i/${k}.webp" data-a="${n}"><img src="i/${k}.webp" alt="${n}"></button>`).join('');
-  if(FOTO){const q=/^foto-.+-(cor|pb|mix)$/.exec(S.c);aba(q?q[1]:'des')}
-  for(const[g,k]of[['oc','c'],['of','f'],['om','m'],['ox','x'],['oe','env'],['ol','l']])for(const b of $(g).children)b.setAttribute('aria-pressed',b.dataset.k===S[k]);
-  [...$('tem').children].forEach((b,i)=>b.setAttribute('aria-pressed',T[i][1]===S.c&&T[i][2]===S.f&&T[i][3]===S.m&&S.x===S.m&&T[i][6]===S.env));
+  if(grp(S.c)==='kar')KC=S.c.split('-').pop();aba(grp(S.c));fams('tf','of',fam(S.f));fams('tm','om',fam(S.m));fams('tx','ox',fam(S.x));
+  for(const[g,k]of[['oc','c'],['of','f'],['om','m'],['ox','x'],['oe','env'],['ol','l'],['op','p']])for(const b of $(g).children)b.setAttribute('aria-pressed',b.dataset.k===S[k]);
+  [...$('tem').children].forEach((b,i)=>b.setAttribute('aria-pressed',T[i][1]===S.c&&T[i][2]===S.f&&T[i][3]===S.m&&S.x===(T[i][7]||S.m)&&T[i][6]===S.env));
   if(!calma){const E=$('cena');if(rep.includes('e')){E.classList.remove('vai');void E.offsetWidth;E.classList.add('vai')}
   if(rep.includes('m'))for(const x of E.querySelectorAll('.cx,.ml,.tg')){x.classList.remove('pop');void x.offsetWidth;x.classList.add('pop')}}
   if(pr)try{history.replaceState(null,'','#'+cod())}catch(e){}
   $('url').hidden=true;$('cop').textContent='Copiar link desta combinação';
 }
-function tema(i,rep='em'){const t=T[i];fe=fl=0;Object.assign(S,{c:t[1],f:t[2],m:t[3],x:t[3],fundo:t[4],tinta:t[5],env:t[6]});S.l=lacre();pinta(rep)}
+function tema(i,rep='em'){const t=T[i];fe=fl=0;Object.assign(S,{c:t[1],f:t[2],m:t[3],x:t[7]||t[3],fundo:t[4],tinta:t[5],env:t[6]});S.l=t[8]||lacre();pinta(rep)}
 // ao misturar, o fundo acompanha o forro escolhido
-function clima(){const c={'#FAF6F0':'#EFE9DF','#F7CBE6':'#FCEAF4','#F29AD8':'#F7CBE6','#22304F':'#D3DEF0','#D3DEF0':'#D3DEF0','#92A8D1':'#D3DEF0','#FCEAF4':'#F7CBE6'}[ES[S.f][1]];S.fundo=S.c==='noite'?'#22304F':c;S.tinta=luz(S.fundo)<120?'#FAF6F0':'#22304F';if(!fe)S.env=S.c==='noite'?'#EFE3C6':'#FAF6F0';if(!fl)S.l=lacre()}
-const aba=m=>{for(const b of $('tb').children)b.setAttribute('aria-pressed',b.dataset.m===m);for(const b of $('oc').children)b.hidden=(DES.includes(b.dataset.k)?'des':b.dataset.k.split('-').pop())!==m};
-if(FOTO){$('tb').innerHTML=Object.entries({des:'Desenho',...FT}).map(([m,n])=>`<button data-m="${m}">${n}</button>`).join('');$('tb').onclick=e=>{const b=e.target.closest('button');b&&aba(b.dataset.m)};
+function clima(){let c={'#FAF6F0':'#EFE9DF','#F7CBE6':'#FCEAF4','#F29AD8':'#F7CBE6','#22304F':'#D3DEF0','#D3DEF0':'#D3DEF0','#92A8D1':'#D3DEF0','#FCEAF4':'#F7CBE6'}[ES[S.f][1]];if(/^(toile|listra|lirio-ouro)/.test(S.f))c={azul:'#D3DEF0',rosa:'#FCEAF4',ouro:'#EFE9DF',marinho:'#D3DEF0'}[S.f.split('-')[1]];S.fundo=S.c==='noite'?'#22304F':c;S.tinta=luz(S.fundo)<120?'#FAF6F0':'#22304F';if(!fe)S.env=S.c==='noite'?'#EFE3C6':'#FAF6F0';if(!fl)S.l=lacre()}
+const aba=m=>{for(const b of $('tb').children)b.setAttribute('aria-pressed',b.dataset.m===m);$('kc').hidden=m!=='kar';for(const b of $('kc').children)b.setAttribute('aria-pressed',b.dataset.k===KC);for(const b of $('oc').children){const k=b.dataset.k;b.hidden=grp(k)!==m||m==='kar'&&!k.endsWith('-'+KC)}};
+const fams=(t,o,m)=>{for(const b of $(t).children)b.setAttribute('aria-pressed',b.dataset.m===m);for(const b of $(o).children)b.hidden=fam(b.dataset.k)!==m};
+$('tb').innerHTML=Object.entries({des:'Desenho',kar:'Pasta da Karen',...(FOTO?FT:{})}).map(([m,n])=>`<button data-m="${m}">${n}</button>`).join('');$('tb').onclick=e=>{const b=e.target.closest('button');b&&aba(b.dataset.m)};
+for(const[t,o,F]of[['tf','of',FA],['tm','om',FB],['tx','ox',FA]]){$(t).innerHTML=Object.entries(F).map(([m,n])=>`<button data-m="${m}">${n}</button>`).join('');$(t).onclick=e=>{const b=e.target.closest('button');b&&fams(t,o,b.dataset.m)}}
+$('kc').innerHTML=$('k2').innerHTML=Object.keys(KN).map(k=>`<button data-k="${k}" aria-label="${KN[k][0]}" title="${KN[k][0]}" style="background:${KN[k][1]}"></button>`).join('');
+$('kc').onclick=e=>{const b=e.target.closest('button');if(!b)return;KC=b.dataset.k;if(grp(S.c)==='kar'){pr=1;S.c=S.c.replace(/[a-z]+$/,KC);clima();pinta('')}aba('kar')};
+if(FOTO){
 $('tr').innerHTML=Object.keys(FT).map(m=>`<div><h3>${FT[m]}</h3>${Object.keys(FI).map(i=>`<button data-s="${img('foto-'+i+'-'+m)}" data-a="${FI[i]}, ${FT[m]}" style="display:block;width:100%;margin-bottom:22px"><img src="${img('foto-'+i+'-'+m)}" alt="${FI[i]}, ${FT[m]}" loading="lazy"></button>`).join('')}<button data-s="i/est-foto-${m}.webp" data-a="Estampa com foto" style="display:block;width:100%"><img src="i/est-foto-${m}.webp" alt="Estampa com foto, ${FT[m]}" loading="lazy"></button></div>`).join('')}
 $('tem').innerHTML=T.map(t=>`<button>${t[0]}</button>`).join('');
 $('oc').innerHTML=Object.keys(CV).map(k=>`<button data-k="${k}" aria-label="${CV[k]}" title="${CV[k]}"><img src="${img(k)}" alt=""></button>`).join('');
 const pats=Object.keys(ES).map(k=>`<button data-k="${k}" aria-label="${ES[k][0]}" title="${ES[k][0]}" style="background-image:${url(k)};background-size:${/^[hf]/.test(k)?'150%':'170%'}"></button>`).join('');
 $('of').innerHTML=$('om').innerHTML=$('ox').innerHTML=pats;
+$('om').insertAdjacentHTML('beforeend',Object.keys(MX).map(k=>`<button data-k="${k}" aria-label="${MX[k][0]}" title="${MX[k][0]}" style="background:#FAF6F0"><img src="i/manual-${k}-1-capa.webp" alt="" loading="lazy" style="object-fit:contain"></button>`).join(''));
+$('op').innerHTML=Object.keys(PP).map(k=>`<button data-k="${k}" aria-label="${PP[k][0]}" title="${PP[k][0]}"><img src="i/amostra-${k}.webp" alt="" loading="lazy"></button>`).join('');
 $('oe').innerHTML=EK.map(k=>`<button data-k="${k}" aria-label="${EN[k]}" title="${EN[k]}" style="background:${k}"></button>`).join('');
 $('ol').innerHTML=Object.keys(LA).map(k=>`<button data-k="${k}" aria-label="${LA[k]}" title="${LA[k]}"><img src="${las(k)}" alt=""></button>`).join('');
 [...$('tem').children].forEach((b,i)=>b.onclick=()=>{pr=1;tema(i)});
-for(const[g,k,r]of[['oc','c','e'],['of','f','e'],['om','m','m'],['ox','x','m'],['oe','env',''],['ol','l','']])$(g).onclick=e=>{const b=e.target.closest('button');if(!b)return;pr=1;S[k]=b.dataset.k;if(k==='env')fe=1;if(k==='l')fl=1;if(k==='c'||k==='f')clima();pinta(r)};
-$('sor').onclick=()=>{pr=1;const q=o=>{const k=Object.keys(o);return k[Math.random()*k.length|0]};S.c=q(CV);S.f=q(ES);S.m=q(ES);S.x=q(ES);S.env=q(EN);S.l=q(LA);fe=fl=1;clima();fe=fl=0;pinta('em')};
+for(const[g,k,r]of[['oc','c','e'],['of','f','e'],['om','m','m'],['ox','x','m'],['oe','env',''],['ol','l',''],['op','p','']])$(g).onclick=e=>{const b=e.target.closest('button');if(!b)return;pr=1;S[k]=b.dataset.k;if(k==='env')fe=1;if(k==='l')fl=1;if(k==='c'||k==='f')clima();pinta(r)};
+$('sor').onclick=()=>{pr=1;const q=o=>{const k=Object.keys(o);return k[Math.random()*k.length|0]};S.c=q(CV);S.f=q(ES);S.m=q(MM);S.p=q(PP);S.x=q(ES);S.env=q(EN);S.l=q(LA);fe=fl=1;clima();fe=fl=0;pinta('em')};
 const base=()=>location.href.split('#')[0];
 async function copia(b,u,t){try{await navigator.clipboard.writeText(u);const v=b.textContent;b.textContent=t;setTimeout(()=>b.textContent=v,2500)}catch(e){$('url').hidden=false;$('url').value=u;$('url').scrollIntoView({block:'center'});$('url').select()}}
 $('cop').onclick=e=>copia(e.currentTarget,base()+'#'+cod(),'Link copiado');
@@ -225,11 +251,11 @@ const Q={l:'Lucas',k:'Karen'},V={l:'',k:''};
 for(const q in Q)try{const v=localStorage.getItem('lk-'+q);if(v&&le(v))V[q]=v}catch(e){}
 const guarda=q=>{try{localStorage.setItem('lk-'+q,V[q])}catch(e){}};
 function votos(){
-  $('vt').innerHTML=Object.keys(Q).map(q=>{const o=V[q]&&le(V[q]);return`<div><b>${Q[q]}</b>${o?`<button class="mi" data-ver="${q}" aria-label="Ver a favorita de ${Q[q]}"><i style="background-image:url(${img(o.c)})"></i><i style="background-image:${url(o.f)}"></i><i style="background-image:${url(o.m)}"></i><i style="background-image:${url(o.x)}"></i></button>`:'<span class="vz">Ainda não escolheu</span>'}<button class="gd" data-g="${q}">${o?'Trocar por esta':'Guardar esta'}</button></div>`}).join('');
+  $('vt').innerHTML=Object.keys(Q).map(q=>{const o=V[q]&&le(V[q]);return`<div><b>${Q[q]}</b>${o?`<button class="mi" data-ver="${q}" aria-label="Ver a favorita de ${Q[q]}"><i style="background-image:url(${img(o.c)})"></i><i style="background-image:${url(o.f)}"></i><i style="background-image:${`url(i/manual-${o.m}-1-capa.webp)`}"></i><i style="background-image:${url(o.x)}"></i></button>`:'<span class="vz">Ainda não escolheu</span>'}<button class="gd" data-g="${q}">${o?'Trocar por esta':'Guardar esta'}</button></div>`}).join('');
   const a=V.l&&le(V.l),b=V.k&&le(V.k);$('mv').hidden=!a&&!b;
   if(!a||!b){$('ig').textContent='Montou uma que gostou? Guarde no seu nome e mande o link para o outro escolher também.';return}
-  const ig=[['c','convite'],['f','forro'],['env','cor do envelope'],['l','lacre'],['m','manual'],['x','caixa']].filter(([k])=>a[k]===b[k]).map(x=>x[1]);
-  $('ig').textContent=ig.length===6?'Vocês escolheram tudo igual. Está decidido!':ig.length?'Vocês já concordam em: '+ig.join(', ')+'.':'Ainda não bateu nenhuma. Toque nas miniaturas para ver a do outro.';
+  const ig=[['c','convite'],['f','forro'],['env','cor do envelope'],['l','lacre'],['p','papel'],['m','manual'],['x','caixa']].filter(([k])=>a[k]===b[k]).map(x=>x[1]);
+  $('ig').textContent=ig.length===7?'Vocês escolheram tudo igual. Está decidido!':ig.length?'Vocês já concordam em: '+ig.join(', ')+'.':'Ainda não bateu nenhuma. Toque nas miniaturas para ver a do outro.';
 }
 $('vt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const g=b.dataset.g,v=b.dataset.ver;if(g){V[g]=cod();guarda(g);votos()}else if(v){pr=1;usa(le(V[v]));$('cena').scrollIntoView({block:'nearest'})}};
 $('mv').onclick=e=>copia(e.currentTarget,base()+'#v~'+V.l+'~'+V.k,'Link copiado');
@@ -240,21 +266,74 @@ votos();
 addEventListener('hashchange',rota);
 const ro=rota();if(ro)$(ro>1?'votos':'montar').scrollIntoView();else tema(0);
 // galerias
-const zoom=(s,a,p)=>{$('dp').hidden=!p;if(p)$('dp').href='mesas/'+p+'.pdf';$('di').src=s;$('di').alt=a;$('dl').showModal()};
+const zoom=(s,a,p,t)=>{if(t)tex($('dt'),S.c,S.p);else $('dt').style.backgroundImage='none';$('dp').hidden=!p;if(p)$('dp').href='mesas/'+p+'.pdf';$('di').src=s;$('di').alt=a;$('dl').showModal()};
 $('df').onclick=()=>$('dl').close();$('dl').onclick=e=>{if(e.target.tagName!=='IMG')$('dl').close()};
 const EE={...ES,'hist-ouro':['História, só ouro velho',''],'lirio-ouro':['Lírio, ouro velho',''],'mono-rosa':['Monograma, rosa',''],'coisas-marinho':['Nossas coisas, marinho','']};
-$('es').innerHTML=Object.keys(EE).filter(k=>!/foto/.test(k)).map(k=>`<button class="${/hist-perola|lirio-rosa/.test(k)?'g':/hist-marinho|lirio-marinho/.test(k)?'w':''}" data-s="i/est-${k}.webp" data-a="${EE[k][0]}" style="background-image:${url(k)}"><span class="nm">${EE[k][0]}</span></button>`).join('');
+$('es').innerHTML=Object.keys(EE).filter(k=>!/foto|toile|listra|peonia/.test(k)).map(k=>`<button class="${/hist-perola|lirio-rosa/.test(k)?'g':/hist-marinho|lirio-marinho/.test(k)?'w':''}" data-s="i/est-${k}.webp" data-a="${EE[k][0]}" style="background-image:${url(k)}"><span class="nm">${EE[k][0]}</span></button>`).join('');
 const cart=(id,l,L)=>{$(id).style.setProperty('--l',L);$(id).innerHTML=l.map(([s,n])=>`<button data-s="${s}" data-a="${n}"><img src="${s}" alt="" loading="lazy"><span>${n}</span></button>`).join('')};
 cart('cc',[...DES.map(k=>[img(k),CV[k]]),['i/convite-verso.webp','Verso, com o texto']],'min(270px,68vw)');
 const mc=[['1-capa','Capa'],['2-carta','Carta'],['3-o-dia','O dia'],['4-padrinhos','Traje dos padrinhos'],['5-madrinhas','Traje das madrinhas'],['6-combinados','Combinados'],['7-missao','A missão'],['verso','Verso']];
 cart('m1',mc.map(m=>[`i/manual-lirio-rosa-${m[0]}.webp`,m[1]]),'min(270px,68vw)');cart('m2',mc.map(m=>[`i/manual-hist-rosa-${m[0]}.webp`,m[1]]),'min(270px,68vw)');
 cart('cx',[['i/save-pequenos.webp','Save the date, crianças'],['i/save-lirio.webp','Save the date, lírio'],['i/padrinho.webp','Pedido aos padrinhos'],['i/lacre-nos.webp','Lacre com vocês'],['i/lacre-lirio.webp','Lacre com lírio'],['i/digital-nos.webp','WhatsApp, nós dois'],['i/digital-pequenos.webp','WhatsApp, pequenos'],['i/digital-lirio.webp','WhatsApp, lírio'],...(FOTO?Object.keys(FT).flatMap(m=>[['i/save-foto-'+m+'.webp','Save the date, '+FT[m].toLowerCase()],['i/digital-foto-'+m+'.webp','WhatsApp, '+FT[m].toLowerCase()]]):[])],'min(240px,60vw)');
-for(const i of['jt','ms','cm','es',...(FOTO?['tr']:[]),'cc','m1','m2','cx'])$(i).addEventListener('click',e=>{const b=e.target.closest('button');b&&zoom(b.dataset.s,b.dataset.a,b.dataset.p)});
+for(const i of['jt','ck','ms','cm','es',...(FOTO?['tr']:[]),'cc','m1','m2','cx'])$(i).addEventListener('click',e=>{const b=e.target.closest('button');b&&zoom(b.dataset.s,b.dataset.a,b.dataset.p)});
 $('mp').onclick=e=>zoom(e.currentTarget.dataset.s,e.currentTarget.dataset.a);
 const bm=([k,n,w,h])=>`<button data-s="i/${k}.webp" data-a="${n}" data-p="${k}"><img src="i/${k}.webp" alt="" width="${w||800}" height="${h||1200}" loading="lazy"><span>${n}</span></button>`;
-$('ms').innerHTML=[['vila-belmiro','Vila Belmiro, Santos'],['signal-park','Signal Park, Borussia Dortmund'],['maracana','Maracanã, Flamengo'],['santiago-bernabeu','Santiago Bernabéu, Real Madrid'],['mineirao','Mineirão, Cruzeiro'],['arena-curuzu','Arena Curuzu, Paysandu'],['la-bombonera','La Bombonera, Boca Juniors'],['parc-des-princes','Parc des Princes, Paris Saint-Germain'],['bancomer','Bancomer, Monterrey'],['sofi-stadium','SoFi Stadium, Rams e Chargers'],['heriberto-hulse','Heriberto Hülse, Criciúma'],['toca-da-raposa-4','Toca da Raposa 4, Cruzeiro']].map(([k,n])=>bm(['Mesa-'+k,n])).join('');
+const MS=[['vila-belmiro','Vila Belmiro, Santos'],['signal-park','Signal Park, Borussia Dortmund'],['maracana','Maracanã, Flamengo'],['santiago-bernabeu','Santiago Bernabéu, Real Madrid'],['mineirao','Mineirão, Cruzeiro'],['arena-curuzu','Arena Curuzu, Paysandu'],['la-bombonera','La Bombonera, Boca Juniors'],['parc-des-princes','Parc des Princes, Paris Saint-Germain'],['bancomer','Bancomer, Monterrey'],['sofi-stadium','SoFi Stadium, Rams e Chargers'],['heriberto-hulse','Heriberto Hülse, Criciúma'],['toca-da-raposa-4','Toca da Raposa 4, Cruzeiro']];
+$('ms').innerHTML=MS.map(([k,n])=>bm(['Mesa-'+k,n])).join('');
 $('cm').style.setProperty('--l','min(240px,60vw)');
 $('cm').innerHTML=[['Mapa-mesas','Mapa das mesas'],['Mesa-noivos','Mesa dos noivos'],['Marcador-lugar','Nome do convidado'],['Cardapio','Cardápio'],['Bar','Bar'],['Porta-copos','Porta-copos'],['Anel-guardanapo','Cinta do guardanapo'],['Tag-lembranca','Tag da lembrancinha'],['Bem-casado','Bem-casado'],['Agradecimento','Agradecimento']].map(([k,n])=>bm([k,n]).replace(/ width="\d+" height="\d+"/,'')).join('');
+const verP=()=>zoom(img(S.c),CV[S.c]+', papel '+PP[S.p][0].toLowerCase(),'',1);$('ca').onclick=$('vp').onclick=verP;
+const ideias=c=>{for(const b of $('k2').children)b.setAttribute('aria-pressed',b.dataset.k===c);cart('ck',[...Object.keys(KM).map(m=>[img('k-'+m+'-'+c),KM[m]]),['i/manual-redondo-'+c+'-1-capa.webp','Manual redondo na argola'],['i/manual-vegetal-'+c+'-1-capa.webp','Manual em papel vegetal'],...[['toile','Estampa do Haras'],['listra','Listras e lírios'],['peonia','Peônias']].map(([k,n])=>['i/est-'+k+'-'+c+'.webp',n]),['i/lacre-cera-'+c+'.webp','Lacre de cera']],'min(250px,62vw)')};ideias('azul');
+$('k2').onclick=e=>{const b=e.target.closest('button');b&&ideias(b.dataset.k)};
+// PDF com tudo que está escolhido, montado no próprio aparelho
+async function geraPDF(aviso,mesas){
+  const W=2200,H=1556,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d'),I={},INK='#22304F',PER='#FAF6F0';
+  const I_=s=>I[s]||(I[s]=new Promise((ok,no)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=()=>no(new Error(s));i.src=s}));
+  await Promise.all(['500 40px SC','italic 500 40px IT','400 40px Jost'].map(f=>document.fonts.load(f)));
+  const som=(b=26,y=12)=>{g.shadowColor='rgba(20,25,45,.28)';g.shadowBlur=b;g.shadowOffsetY=y},sem=()=>{g.shadowColor='transparent';g.shadowBlur=0;g.shadowOffsetY=0};
+  const tx=(s,x,y,z,f='SC',c=INK,al='left',max=9e9)=>{const F=z=>g.font=f==='IT'?`italic 500 ${z}px IT`:f==='SC'?`500 ${z}px SC`:`400 ${z}px Jost`;F(z);while(g.measureText(s).width>max&&z>14)F(--z);g.fillStyle=c;g.textAlign=al;g.fillText(s,x,y)};
+  const im=async(s,x,y,w,h,sh=1)=>{const i=await I_(s);if(w&&!h)h=w*i.height/i.width;if(!w)w=h*i.width/i.height;if(sh)som();g.drawImage(i,x,y,w,h);sem();return[w,h]};
+  const cabe=async(s,x,y,w,h,sh=1)=>{const i=await I_(s),k=Math.min(w/i.width,h/i.height);return im(s,x+(w-i.width*k)/2,y+(h-i.height*k)/2,i.width*k,i.height*k,sh)};
+  const est=async(e,x,y,w,h,z)=>{const i=await I_(`i/est-${e}.webp`);g.save();g.beginPath();g.rect(x,y,w,h);g.clip();g.fillStyle=ES[e][1];g.fillRect(x,y,w,h);for(let a=x;a<x+w;a+=z)for(let b=y;b<y+h;b+=z)g.drawImage(i,a,b,z+.6,z+.6);g.restore()};
+  const pol=(P,x,y,w,h)=>{g.beginPath();P.forEach(([a,b],i)=>g[i?'lineTo':'moveTo'](x+w*a/100,y+h*b/100));g.closePath()};
+  // convite com o relevo do papel, respeitando o recorte
+  const conv=async(x,y,w)=>{const i=await I_(img(S.c)),h=w*i.height/i.width,o=document.createElement('canvas');o.width=Math.round(w);o.height=Math.round(h);const q=o.getContext('2d');q.drawImage(i,0,0,o.width,o.height);if(S.p!=='fosco'){q.globalCompositeOperation='source-atop';q.drawImage(await I_(`i/papel-${S.p}.webp`),0,0,o.width,o.height)}som();g.drawImage(o,x,y,w,h);sem();return h};
+  const faixa=async(x,y,w,h,e,z,fx)=>{som();g.fillStyle=ES[e][1];g.fillRect(x,y,w,h);sem();await est(e,x,y,w,h,z);g.fillStyle=PER;g.strokeStyle='#B09256';g.lineWidth=4;g.fillRect(...fx);g.strokeRect(...fx);await cabe('i/logo-gold.svg',fx[0]+fx[2]*.2,fx[1]+fx[3]*.16,fx[2]*.6,fx[3]*.68,0)};
+  const env=async(x,y,u)=>{const w=56*u,h=37*u,fy=y-25*u,fh=25*u;
+    som(40,18);g.fillStyle=S.env;g.fillRect(x,y,w,h);pol([[0,100],[46,5],[50,2],[54,5],[100,100]],x,fy,w,fh);g.fill();sem();
+    g.save();g.fillStyle=S.env;pol([[0,101],[46,5],[50,2],[54,5],[100,101]],x,fy,w,fh);g.fill();pol([[3.6,100],[47,10.5],[50,8],[53,10.5],[96.4,100]],x,fy,w,fh);g.clip();await est(S.f,x,fy,w,fh,30*u);g.restore();
+    await est(S.f,x+3,y,w-6,h-6,30*u);const i=await I_(img(S.c)),cw=29*u;await conv(x+13.5*u,y+h-10*u-cw*i.height/i.width,cw);
+    g.fillStyle=S.env;pol([[0,0],[46,56],[50,59],[54,56],[100,0],[100,100],[0,100]],x,y,w,h);g.fill();g.fillStyle='rgba(34,48,79,.045)';pol([[0,100],[50,52],[100,100]],x,y,w,h);g.fill();
+    await im(las(S.l),x+w/2-4.75*u,y+h*.62-4.75*u,9.5*u,9.5*u)};
+  const pgs=[],fundo=c=>{g.fillStyle=c;g.fillRect(0,0,W,H)},tit=(t,c=INK)=>tx(t,110,170,84,'SC',c);
+  const N=mesas?8:6;let n=0;
+  const fim=async()=>{const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.88));pgs.push(new Uint8Array(await b.arrayBuffer()));aviso(++n,N);await new Promise(r=>setTimeout(r,30))};
+  // capa
+  fundo(S.fundo);await est(S.f,0,0,W*.44,H,620);tx('Lucas',W*.72,620,210,'SC',S.tinta,'center');tx('& Karen',W*.72,820,210,'SC',S.tinta,'center');tx('A identidade do nosso casamento',W*.72,930,62,'IT',S.tinta,'center');tx('18 de setembro de 2027',W*.72,1090,46,'SC',S.tinta,'center');tx('Haras Fonte Viva, Confins, MG',W*.72,1150,34,'Jost',S.tinta,'center');await cabe(luz(S.fundo)<120?'i/logo-champ.svg':'i/logo-gold.svg',W*.72-120,1250,240,180,0);await fim();
+  // conjunto
+  fundo(S.fundo);tx('Tudo junto',110,170,84,'SC',S.tinta);{const u=13.6,X=70,Y=230;await env(X+3*u,Y+33*u,u);await faixa(X+62*u,Y+2*u,35*u,35*u,S.x,26*u,[X+62*u,Y+13*u,35*u,12.6*u]);await cabe(`i/manual-${S.m}-1-capa.webp`,X+63*u,Y+41*u,33*u,38.5*u);await faixa(X+8*u,Y+75*u,34*u,14*u,S.f,22*u,[X+18.9*u,Y+75*u,12.2*u,14*u])}
+  {let y=360;for(const[a,b]of[['Convite',CV[S.c]],['Papel',PP[S.p][0]],['Dentro do envelope',ES[S.f][0]],['Envelope',EN[S.env]||'Champanhe'],['Lacre',LA[S.l]],['Manual',MM[S.m][0]],['Caixa dos padrinhos',ES[S.x][0]]]){tx(a,1500,y,34,'Jost',S.tinta);tx(b,1500,y+58,52,'SC',S.tinta,'left',620);y+=146}}await fim();
+  // convite
+  fundo('#EFE9DF');tit('O convite');await conv(330,260,820);await im('i/convite-verso.webp',1290,330,700);tx(CV[S.c],330+410,1486,40,'IT',INK,'center',820);tx('Verso, papel '+PP[S.p][0].toLowerCase(),1640,1400,40,'IT',INK,'center',800);await fim();
+  // envelope
+  fundo(S.fundo);await est(S.f,W*.52,0,W*.48,H,760);tx('O envelope',110,170,84,'SC',S.tinta);await env(110,760,16.2);tx('Forro: '+ES[S.f][0],110,1450,40,'IT',S.tinta,'left',560);tx('Lacre: '+LA[S.l],700,1450,40,'IT',S.tinta,'left',400);await fim();
+  // manual
+  fundo('#FAF6F0');tit('O manual dos padrinhos');if(MX[S.m]){await cabe(`i/manual-${S.m}-1-capa.webp`,500,230,1200,1230,0);tx(MM[S.m][0],W/2,1500,42,'IT',INK,'center')}else for(let i=0;i<8;i++)await cabe(`i/manual-${S.m}-${mc[i][0]}.webp`,110+(i%4)*505,240+(i>>2)*640,465,600);await fim();
+  // caixa e digitais
+  fundo('#D3DEF0');tit('Caixa, save the date e WhatsApp');await faixa(110,300,860,860,S.x,560,[110,575,860,310]);tx('Caixa: '+ES[S.x][0],540,1250,42,'IT',INK,'center',860);{const p=parc(S.c);await cabe(`i/${p[0][0]}.webp`,1080,300,460,860);await cabe(`i/${p[1][0]}.webp`,1620,300,470,860);tx('Save the date',1310,1250,42,'IT',INK,'center');tx('WhatsApp',1855,1250,42,'IT',INK,'center')}await fim();
+  if(mesas){fundo('#D3DEF0');tit('Cada mesa, um estádio');for(let i=0;i<12;i++)await cabe(`i/Mesa-${MS[i][0]}.webp`,110+(i%6)*335,250+(i/6|0)*630,300,600);await fim();
+    fundo('#FCEAF4');tit('Na mesa');await im('i/mesa-posta.webp',110,250,1230);let i=0;for(const k of['Mesa-noivos','Cardapio','Marcador-lugar','Bar'])await cabe(`i/${k}.webp`,1420+(i%2)*345,250+(i++>>1)*440,315,410);await cabe('i/Mapa-mesas.webp',1420,1130,315,380);await cabe('i/Tag-lembranca.webp',1765,1130,315,380);let x=110;for(const k of['Porta-copos','Bem-casado','Anel-guardanapo','Agradecimento']){await cabe(`i/${k}.webp`,x,1160,285,320);x+=315}await fim()}
+  // arquivo PDF: uma imagem por página, A4 deitado
+  const te=new TextEncoder,P=[],of=[];let t=0;const w=d=>{const b=typeof d==='string'?te.encode(d):d;P.push(b);t+=b.length},ob=(i,d)=>{of[i]=t;w(i+' 0 obj\n');for(const z of d)w(z);w('\nendobj\n')};
+  w('%PDF-1.4\n%\u00e2\u00e3\n');ob(1,['<</Type/Catalog/Pages 2 0 R>>']);ob(2,[`<</Type/Pages/Count ${pgs.length}/Kids[${pgs.map((_,i)=>3+i*3+' 0 R').join(' ')}]>>`]);
+  pgs.forEach((b,i)=>{const a=3+i*3,c='q 841.89 0 0 595.28 0 0 cm /I Do Q';ob(a,[`<</Type/Page/Parent 2 0 R/MediaBox[0 0 841.89 595.28]/Resources<</XObject<</I ${a+2} 0 R>>>>/Contents ${a+1} 0 R>>`]);ob(a+1,[`<</Length ${c.length}>>stream\n${c}\nendstream`]);ob(a+2,[`<</Type/XObject/Subtype/Image/Width ${W}/Height ${H}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${b.length}>>stream\n`,b,'\nendstream'])});
+  const x=t,m=3+pgs.length*3;w(`xref\n0 ${m}\n0000000000 65535 f \n`+Array.from({length:m-1},(_,i)=>String(of[i+1]).padStart(10,'0')+' 00000 n \n').join('')+`trailer<</Size ${m}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);
+  return new File(P,'Lucas-e-Karen-identidade.pdf',{type:'application/pdf'});
+}
+
+let arq=null;
+$('pdf').onclick=async()=>{const b=$('pdf');b.disabled=true;$('pe').textContent='';const antes=cod();try{const f=await geraPDF((n,N)=>b.textContent=`Montando, página ${n} de ${N}`,$('pm').checked);if(cod()!==antes)throw 0;arq=f;const u=URL.createObjectURL(f);$('pa').href=u;$('pa').hidden=false;b.hidden=true;$('ps').hidden=!(navigator.canShare&&navigator.canShare({files:[f]}));$('pe').textContent='Pronto. Se mudar alguma peça, é só montar de novo.'}catch(e){$('pe').textContent=e===0?'Você mudou uma peça no meio. Monte de novo.':'Não deu para montar agora. Confira a internet e tente de novo.'}b.disabled=false;b.textContent='Montar o PDF'};
+$('ps').onclick=()=>navigator.share({files:[arq],title:'Lucas e Karen'}).catch(()=>{});$('pm').onchange=()=>velho();
 // abertura: os desenhos se fazem sozinhos e trocam
 const A=$('d-oculos'),B=$('d-adultos');
 for(const s of[A,B])[...s.children].forEach((p,i,l)=>p.style.setProperty('--d',(i/l.length*2.6).toFixed(2)+'s'));
