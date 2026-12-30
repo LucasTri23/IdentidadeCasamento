@@ -130,7 +130,7 @@ footer{background:#22304F;color:#FAF6F0;padding:64px 0;text-align:center}footer 
 <div class="tg pat"></div>
 </div></div>
 <div class="gr">
-<div><h3>Convite <span id="nc"></span></h3><div class="op cv" id="oc" role="group" aria-label="Convite"></div></div>
+<div><h3>Convite <span id="nc"></span></h3><!--FOTO--><div class="tb" id="tb" role="group" aria-label="Estilo do convite"></div><!--/FOTO--><div class="op cv" id="oc" role="group" aria-label="Convite"></div></div>
 <div><h3>Dentro do envelope <span id="nf"></span></h3><div class="op" id="of" role="group" aria-label="Forro do envelope"></div></div>
 <div><h3>Manual e caixa <span id="nm"></span></h3><div class="op" id="om" role="group" aria-label="Manual dos padrinhos"></div></div>
 <div class="fim"><button class="bt" id="cop">Copiar link desta combinação</button><button class="bt v" id="sor">Sortear</button></div>
@@ -138,7 +138,7 @@ footer{background:#22304F;color:#FAF6F0;padding:64px 0;text-align:center}footer 
 </div></div>
 </div></section>
 <section class="fx"><div class="c ent"><h2>As estampas</h2><p class="sub">A primeira conta a história de vocês: os óculos escuros, a bola, a rosa da mesa e o lírio do buquê. Toque para ampliar.</p><div class="gz"><div class="es" id="es"></div></div></div></section>
-
+<!--FOTO--><section class="fx" style="background:#F29AD8"><div class="c ent"><h2>Com as fotos de vocês</h2><p class="sub">As mesmas três ideias em cores, em preto e branco e mescladas, com um pouco de cor no meio. Toque em uma para ver de perto.</p><div class="tr" id="tr"></div></div></section><!--/FOTO-->
 <section class="fx" style="background:#FCEAF4"><div class="c ent"><h2>Os convites desenhados</h2><div class="cs sb" id="cc"></div></div></section>
 <section class="fx"><div class="c ent"><h2>O manual com o lírio</h2><p class="sub">O mesmo modelo que a Karen gostou. Só a estampa mudou.</p><div class="cs" id="m1"></div></div>
 <div class="c ent" style="margin-top:44px"><h2>O manual com a história</h2><div class="cs" id="m2"></div></div></section>
@@ -148,7 +148,7 @@ footer{background:#22304F;color:#FAF6F0;padding:64px 0;text-align:center}footer 
 <script>
 {
 const $=i=>document.getElementById(i),R=document.documentElement,calma=matchMedia('(prefers-reduced-motion:reduce)').matches;R.classList.add('js');
-const FOTO=false;
+const FOTO=true;
 const CV={lirio:'Um lírio só',nos:'Nós dois',pequenos:'Desde pequenos','ontem-hoje':'Ontem e hoje',letra:'Só letra',estampado:'Estampado',noite:'Lírio à noite',aquarela:'Aquarela, a primeira',lugar:'Aquarela com o lugar'};
 const FT={cor:'Em cores',pb:'Preto e branco',mix:'Mesclado'},FI={casal:'Nós dois',pequenos:'Desde pequenos','ontem-hoje':'Ontem e hoje'},DES=Object.keys(CV);
 if(FOTO)for(const m in FT)for(const i in FI)CV['foto-'+i+'-'+m]=FI[i]+', '+FT[m].toLowerCase();
@@ -167,7 +167,7 @@ function pinta(rep){
   s.setProperty('--forro',url(S.f));s.setProperty('--forroc',ES[S.f][1]);s.setProperty('--man',url(S.m));s.setProperty('--manc',ES[S.m][1]);
   $('ic').src=img(S.c);$('im').src=`i/manual-${S.m}-1-capa.webp`;$('il').src='i/lacre-'+(/hist|coisas/.test(S.f)&&!/foto/.test(S.c)?'nos':'lirio')+'.webp';
   $('nc').textContent=CV[S.c];$('nf').textContent=ES[S.f][0];$('nm').textContent=ES[S.m][0];
-  if(FOTO){const q=/^foto-.+-(cor|pb|mix)$/.exec(S.c);}
+  if(FOTO){const q=/^foto-.+-(cor|pb|mix)$/.exec(S.c);aba(q?q[1]:'des')}
   for(const[g,k]of[['oc','c'],['of','f'],['om','m']])for(const b of $(g).children)b.setAttribute('aria-pressed',b.dataset.k===S[k]);
   [...$('tem').children].forEach((b,i)=>b.setAttribute('aria-pressed',T[i][1]===S.c&&T[i][2]===S.f&&T[i][3]===S.m));
   if(!calma){const E=$('cena');if(rep.includes('e')){E.classList.remove('vai');void E.offsetWidth;E.classList.add('vai')}
